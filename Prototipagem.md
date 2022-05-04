@@ -19,9 +19,9 @@ Primeiro o usuário fornece suas informações para o Bazar RJV para que se poss
 # Definição dos casos de uso:
 *  Busca
 *  Filtro de busca
-*  Compra - (4 casos de uso- Creat, Read, Delete e Uptade)
-*  Venda - (4 casos de uso Creat, Read, Delete e Uptade)
-*  Perfil geral - (4 casos de uso Creat, Read, Delete e Uptade)
+*  Compra - (4 casos de uso - Creat, Read, Delete e Uptade)
+*  Venda - (4 casos de uso - Creat, Read, Delete e Uptade)
+*  Perfil geral - (4 casos de uso - Creat, Read, Delete e Uptade)
 
 
 
