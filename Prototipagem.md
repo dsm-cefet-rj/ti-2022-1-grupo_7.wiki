@@ -17,11 +17,11 @@ Primeiro o usuário fornece suas informações para o Bazar RJV para que se poss
 *  Perfil (Renato)
 
 Definição dos casos de uso:
-1- Busca
-2- Filtro de busca
-3- Compra - 4 entidades
-4- Venda - 4 entidades
-5- Perfil geral - 4 entidades
+*  Busca
+*  Filtro de busca
+*  Compra - 4 entidades
+*  Venda - 4 entidades
+*  Perfil geral - 4 entidades
 
 
 
