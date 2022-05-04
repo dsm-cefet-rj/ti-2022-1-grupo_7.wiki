@@ -11,7 +11,7 @@ Devido ao grande aumento do preço sobre as peças de roupa que tem ocorrido atu
 # Processo de negócio principal:
 Primeiro o usuário fornece suas informações para o Bazar RJV para que se possa conhecer seus usuários, após isso o usuário escolhe entre anuncia algum artigo, onde usuário será direcionado a uma parte onde poderá anunciar alguma peça o qual queira vender no bazar, fornecendo as informações do produto, ou comprar algum artigo do bazar, onde o cliente possui inúmeras ofertas de produtos de vários vendedores diferentes.
 
-#Entidades:
+# Entidades:
 *  Comprador(Victor)
 *  Vendedor(José)
 *  Perfil (Renato)
