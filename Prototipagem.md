@@ -1,4 +1,4 @@
-#Nome do Sistema: Bazar RJV
+# Nome do Sistema: Bazar RJV
 
 Declaração de Propósito: Plataforma para Venda de roupas usados e/ou semi-novas
 
