@@ -16,7 +16,7 @@ Primeiro o usuário fornece suas informações para o Bazar RJV para que se poss
 *  Vendedor(José)
 *  Perfil (Renato)
 
-Definição dos casos de uso:
+# Definição dos casos de uso:
 *  Busca
 *  Filtro de busca
 *  Compra - 4 entidades
@@ -25,7 +25,7 @@ Definição dos casos de uso:
 
 
 
-Telas a projetar:
+# Telas a projetar:
 1.  Tela principal (catálogo)
 1.  Tela do produto
 1.  Tela do perfil
