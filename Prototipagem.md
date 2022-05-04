@@ -1,6 +1,7 @@
 # Nome do Sistema: Bazar RJV
 
-# Declaração de Propósito: Plataforma para Venda de roupas usados e/ou semi-novas
+# Declaração de Propósito:
+ Plataforma para Venda de roupas usados e/ou semi-novas
 
 # Business case simplificado:
 Devido ao grande aumento do preço sobre as peças de roupa que tem ocorrido atualmente, com isso alguns brasileiros pensam sobre comprar roupas de segunda mão, principalmente por sair mais barato, assim como vender algumas de suas roupas que ficaram no armário por tanto tempo sem serem usadas, pensando nisso o objetivo da RJV é desenvolver um software que possa facilitar a compra e venda de roupas usadas conectando o comprador com o vendedor. 
