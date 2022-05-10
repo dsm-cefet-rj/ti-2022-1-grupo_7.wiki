@@ -1,3 +1,5 @@
+
+***
 | Entidade | Produto | Compra |
 | ---- | ---- |
 | Criar Produto | C |
