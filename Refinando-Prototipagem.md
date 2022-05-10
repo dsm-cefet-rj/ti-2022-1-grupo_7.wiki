@@ -34,5 +34,5 @@
 8. Deletar Compra
 
 # Responsáveis pelas entidades:
-Compra - José
-Produto - Vitor
+* Compra - José
+* Produto - Vitor
