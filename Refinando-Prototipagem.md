@@ -32,8 +32,9 @@
 6. Ler Compra 
 7. Atualizar Compra
 8. Deletar Compra
-9. Filtro 
-10. Pesquisa
+9. Mostrar catálogo
+10. Filtro 
+11. Pesquisa
 
 # Responsáveis pelas entidades:
 * Compra - José
