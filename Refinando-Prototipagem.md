@@ -1,4 +1,4 @@
-| Entidade  |  Produto  |  Compra  |
+| Entidade | Produto | Compra |
 | ------------------- | ------------------- |
 |  Criar Produto |  C |
 |  Ler produto |  R |
