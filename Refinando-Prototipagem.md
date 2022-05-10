@@ -1,9 +1,38 @@
 
-***
-| Entidade | Produto | Compra |
-| ---- | ---- |
-| Criar Produto | C |
-| Ler produto | R |
-| Atualizar Produto | U | 
-| Deletar Produto | D | 
+# Matriz CRUD
+| Entidade          | Produto | Compra |
+| ----              | ----    |--------|
+| Criar Produto     | C       |        |
+| Ler produto       | R       |        |
+| Atualizar Produto | U       |        |
+| Deletar Produto   | D       |        |
+| Criar Compra      |         | C      |
+|Ler compra         |         | R      |
+|Atualizar Compra   |         | U      |
+|Deletar Compra     |         | D      |
 
+# Matriz Perfil X funcionalidade
+| Funcionalidade    | Vendedor | Comprador | Administrador|
+| ---               | -----    | ----      |  -----       | 
+| Criar Produto     |          |  X        |  X           | 
+| Ler produto       |          |  X        |  X           | 
+| Atualizar Produto |          |  X        |  X           | 
+| Deletar Produto   |          |  X        |  X           | 
+| Criar Compra      |  X       |           |  X           | 
+|Ler compra         |  X       |           |  X           | 
+|Atualizar Compra   |  X       |           |  X           | 
+|Deletar Compra     |  X       |           |  X           | 
+
+# Priorização de Requisitos
+1. Criar Produto
+2. Ler Produto
+3. Atualizar Produto
+4. Deletar Produto 
+5. Criar Compra
+6. Ler Compra 
+7. Atualizar Compra
+8. Deletar Compra
+
+# Responsáveis pelas entidades:
+Compra - José
+Produto - Vitor
