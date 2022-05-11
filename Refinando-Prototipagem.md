@@ -37,7 +37,7 @@
 
 # Responsáveis pelas entidades:
 * Compra - José
-* Produto - Vitor
+* Produto - Victor
 
 ![image](https://user-images.githubusercontent.com/104699228/167915050-c0ea6a04-ca61-476b-a2bd-5b392dd30eeb.png)
 ![image](https://user-images.githubusercontent.com/104699228/167914578-5fa87b19-d729-4d77-945e-919f4527c8f3.png)
