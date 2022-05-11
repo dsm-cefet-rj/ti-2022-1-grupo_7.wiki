@@ -34,6 +34,7 @@
 8. Deletar Compra
 9. Mostrar catálogo
 10. Pesquisa
+11. Filtro
 
 # Responsáveis pelas entidades:
 * Compra - José
