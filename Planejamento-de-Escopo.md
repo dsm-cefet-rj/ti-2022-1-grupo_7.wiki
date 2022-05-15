@@ -32,7 +32,7 @@ Definição do escopo (requisitos em ordem de prioridade):
 |06|visualizar compras|verificar as compras|listar informações sobre a compra|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
 |07|trocar a compra|cliente poder comprar outro produto|atualizar produto da compra|entregável||||
 |08|deletar uma compra|não efetuar compra de um produto|cancelar uma compra|entregável||||
-|09|mostrar anúncios|fazer propaganda|mostrar produtos à venda|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|09|mostrar anúncios|fazer propaganda|mostrar produtos à venda|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/Tela-Principal.html), [CSS1](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Menu.css), [CSS2](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Tela-Principal.css)||
 |10|procurar mercadoria|facilitar uma compra e venda|dar o poder do cliente buscar algo específico|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/Tela-Principal.html), [CSS1](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Menu.css), [CSS2](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Tela-Principal.css)||
 
 Critério de aceitação: cumprimento das exigências dadas pelas intruções semanais do CEO.
