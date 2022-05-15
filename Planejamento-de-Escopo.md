@@ -17,7 +17,20 @@ Definição do escopo (requisitos em ordem de prioridade):
 1. Pesquisa
 
 
-||Matriz de Rastreabilidade|
+||**Matriz de Rastreabilidade**|
 |-|-|
 |**Nome do produto:**|Bazar RJV.|
 |**Descrição do projeto**|Plataforma para Venda de roupas usadas e/ou semi-novas.|
+
+|**ID**|**Descrição dos requisitos**|**Necessidades, oportunidades, metas e objetivos do negócio**|**Objetivos do projeto**|**Entregas da EAP**|**Design do produto**|**Desenvolvimento do produto**|**Casos de teste**|
+|-|-|-|-|-|-|-|-|
+|01||||||||
+|02||||||||
+|03||||||||
+|04||||||||
+|05||||||||
+|06||||||||
+|07||||||||
+|08||||||||
+|09||||||||
+|10||||||||
