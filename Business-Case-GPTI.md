@@ -5,7 +5,7 @@ https://cefetrjbr-my.sharepoint.com/:x:/g/personal/18102414723_cefet-rj_br/EUCUV
 https://cefetrjbr-my.sharepoint.com/:x:/g/personal/18102414723_cefet-rj_br/EXsP_DRyvwFIo4g6pbwOz4sBYuOIQNltXocwtYAHQ7IDdg?e=nhm2XZ
 
 
-# RISCOS DO PROJETO
+# Riscos do Projeto
 Objetivo geral: são considerados os seguintes riscos (recursos – pessoal, clientes, condições de mercado e concorrentes).
 - Concorrência (possível escassez de clientes devido a softwares que fazem a mesma coisa já existentes);
 - Segurança (fraudes e golpes por parte do usuário que vende o produto);
@@ -13,7 +13,7 @@ Objetivo geral: são considerados os seguintes riscos (recursos – pessoal, cli
 - Mais do mesmo (por ter uma proposta já conhecida pelas pessoas e não apresentar um diferencial dentre os outros sites de compra de usados acabar sendo pouco visível e pouco procurado);
 - Ataques ao banco de dados (risco de ataques cibernéticos).
 
-## BENEFÍCIOS DO PROJETO
+## Benefícios do Projeto
 Objetivo geral: benefícios diretos e indiretos para a realização do projeto (exemplo, geração de empregos, benefícios sociais).
 - Avanço tecnológico (possibilidade de alcançar pessoas de todo o brasil, portanto um alto índice de clientes);
 - Custos baixos com produtos para venda (já que dentro do software o usuário toma como papel o de vendedor de outro usuário da plataforma);
