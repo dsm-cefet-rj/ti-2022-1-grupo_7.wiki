@@ -18,6 +18,7 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 
 |Matriz de Rastreabilidade|
-|-|
+
+
 |**Nome do produto:**|Bazar RJV.|
 |**Descrição do projeto**|Plataforma para Venda de roupas usadas e/ou semi-novas.|
