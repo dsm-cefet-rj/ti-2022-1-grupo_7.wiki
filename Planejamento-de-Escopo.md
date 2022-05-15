@@ -15,6 +15,8 @@ Definição do escopo (requisitos em ordem de prioridade):
 1. Deletar compra
 1. Mostrar catálogo
 1. Pesquisa
+
+
 ||Matriz de Rastreabilidade|
 |-|-|
 |**Nome do produto:**|Bazar RJV.|
