@@ -24,7 +24,7 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 |**ID**|**Descrição dos requisitos**|**Necessidades, oportunidades, metas e objetivos do negócio**|**Objetivos do projeto**|**Entregas da EAP**|**Design do produto**|**Desenvolvimento do produto**|**Casos de teste**|
 |-|-|-|-|-|-|-|-|
-|01||||||||
+|01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida||fotos da mercadorias|código fonte||
 |02||||||||
 |03||||||||
 |04||||||||
