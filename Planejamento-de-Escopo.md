@@ -31,7 +31,7 @@ Definição do escopo (requisitos em ordem de prioridade):
 |05|começar a comprar produtos|comprar um produto|cliente comprar mercadoria|entregável||||
 |06|visualizar compras|verificar as compras|listar informações sobre a compra|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
 |07|trocar a compra|cliente poder comprar outro produto|atualizar produto da compra|entregável||||
-|08|deletar uma compra|não efetuar compra de um produto|cancelar uma compra|entregável|entregável|||
+|08|deletar uma compra|não efetuar compra de um produto|cancelar uma compra|entregável||||
 |09|mostrar anúncios|fazer propaganda|mostrar produtos à venda|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
 |10|procurar mercadoria|facilitar uma compra e venda|dar o poder do cliente buscar algo específico|entregável||||
 
