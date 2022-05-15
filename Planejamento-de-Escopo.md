@@ -18,4 +18,5 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 |**Matriz de Rastreabilidade**|
 |-|
-
+|**Nome do produto:**||
+|**Descrição do projeto**||
