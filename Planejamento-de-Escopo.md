@@ -25,9 +25,9 @@ Definição do escopo (requisitos em ordem de prioridade):
 |**ID**|**Descrição dos requisitos**|**Necessidades, oportunidades, metas e objetivos do negócio**|**Objetivos do projeto**|**Entregas da EAP**|**Design do produto**|**Desenvolvimento do produto**|**Casos de teste**|
 |-|-|-|-|-|-|-|-|
 |01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|02|||||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|03||||||||
-|04||||||||
+|02|descrever produto|divuldar produto|anunciar produto||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|03|atualizar as informações sobre o produto|manter as informações de propaganda do produto sempre atualizadas|deixar os clientes informados sobre os produtos|||||
+|04|excluir produto anunciado|retirar mercadoria|remover mercadoria do catálogo|||||
 |05||||||||
 |06|||||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
 |07||||||||
