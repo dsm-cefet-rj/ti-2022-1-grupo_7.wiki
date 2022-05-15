@@ -2,7 +2,7 @@ Escopo do produto:
 Um software web, um bazar online que terá vendedores e compradores de roupas usadas e/ou semi-novas.
 
 Escopo do projeto:
-A equipe de gerência vai supervisionar, administrar e controlar a equipe de desenvolvedores. A equipe de desenvolvedores irá projetar e  construir o software. OBS: neste tópicos podemos incluir o escopo de produto.
+A equipe de gerência vai supervisionar, administrar e controlar a equipe de desenvolvedores. A equipe de desenvolvedores irá projetar e  construir o software. OBS: neste tópicos incluímos o escopo de produto.
  
 Definição do escopo (requisitos em ordem de prioridade):
 1. Criar produto
@@ -36,3 +36,5 @@ Definição do escopo (requisitos em ordem de prioridade):
 |10|procurar mercadoria|facilitar uma compra e venda|dar o poder do cliente buscar algo específico|entregável||||
 
 Critério de aceitação: cumprimento das exigências dadas pelas intruções semanais do CEO.
+
+[EAP](https://cefetrjbr-my.sharepoint.com/:u:/g/personal/17684859765_cefet-rj_br/EXBSY9OJ9-lOnwBlwupOm6QBkAgs6RipyZIcaifWhl8BJw)
