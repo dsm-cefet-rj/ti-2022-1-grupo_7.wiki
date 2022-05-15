@@ -24,7 +24,7 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 |**ID**|**Descrição dos requisitos**|**Necessidades, oportunidades, metas e objetivos do negócio**|**Objetivos do projeto**|**Entregas da EAP**|**Design do produto**|**Desenvolvimento do produto**|**Casos de teste**|
 |-|-|-|-|-|-|-|-|
-|01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/Tela-Produto.html), [CSS1](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Menu.css), [CSS2](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/Tela-Produto.css)||
 |02|descrever produto|divulgar produto|anunciar produto|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|[HTML](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/vender.html), [CSS](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/blob/main/css/anuncio.css)||
 |03|atualizar as informações sobre o produto|manter as informações de propaganda do produto sempre atualizadas|deixar os clientes informados sobre os produtos|entregável||||
 |04|excluir produto anunciado|retirar mercadoria|remover mercadoria do catálogo|entregável||||
