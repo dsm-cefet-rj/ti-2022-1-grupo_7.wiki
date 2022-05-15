@@ -24,13 +24,15 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 |**ID**|**Descrição dos requisitos**|**Necessidades, oportunidades, metas e objetivos do negócio**|**Objetivos do projeto**|**Entregas da EAP**|**Design do produto**|**Desenvolvimento do produto**|**Casos de teste**|
 |-|-|-|-|-|-|-|-|
-|01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|02|descrever produto|divulgar produto|anunciar produto||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|03|atualizar as informações sobre o produto|manter as informações de propaganda do produto sempre atualizadas|deixar os clientes informados sobre os produtos|||||
-|04|excluir produto anunciado|retirar mercadoria|remover mercadoria do catálogo|||||
-|05|começar a comprar produtos|comprar um produto|cliente comprar mercadoria|||||
-|06|visualizar compras|verificar as compras|listar informações sobre a compra||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|07|trocar a compra|cliente poder comprar outro produto|atualizar produto da compra|||||
-|08|deletar uma compra|não efetuar compra de um produto|cancelar uma compra|||||
-|09|mostrar anúncios|fazer propaganda|mostrar produtos à venda||[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
-|10|procurar mercadoria|facilitar uma compra e venda|dar o poder do cliente buscar algo específico|||||
+|01|vendedor cria um produto|vender o produto|ter mercadoria a ser vendida|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|02|descrever produto|divulgar produto|anunciar produto|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|03|atualizar as informações sobre o produto|manter as informações de propaganda do produto sempre atualizadas|deixar os clientes informados sobre os produtos|entregável||||
+|04|excluir produto anunciado|retirar mercadoria|remover mercadoria do catálogo|entregável||||
+|05|começar a comprar produtos|comprar um produto|cliente comprar mercadoria|entregável||||
+|06|visualizar compras|verificar as compras|listar informações sobre a compra|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|07|trocar a compra|cliente poder comprar outro produto|atualizar produto da compra|entregável||||
+|08|deletar uma compra|não efetuar compra de um produto|cancelar uma compra|entregável|entregável|||
+|09|mostrar anúncios|fazer propaganda|mostrar produtos à venda|entregável|[Tela](https://github.com/dsm-cefet-rj/ti-2022-1-grupo_7/wiki/Refinando-Prototipagem)|||
+|10|procurar mercadoria|facilitar uma compra e venda|dar o poder do cliente buscar algo específico|entregável||||
+
+Critério de aceitação: cumprimento das exigências dadas pelas intruções semanais do CEO.
