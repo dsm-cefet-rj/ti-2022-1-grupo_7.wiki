@@ -37,4 +37,5 @@ Definição do escopo (requisitos em ordem de prioridade):
 
 Critério de aceitação: cumprimento das exigências dadas pelas intruções semanais do CEO.
 
-[EAP](https://cefetrjbr-my.sharepoint.com/:u:/g/personal/17684859765_cefet-rj_br/EXBSY9OJ9-lOnwBlwupOm6QBkAgs6RipyZIcaifWhl8BJw)
+# EAP
+![UNkQ6e7V_o](https://user-images.githubusercontent.com/102497892/168652572-9ecb9c25-de2e-4c47-bb07-3783f4062ecd.png)
