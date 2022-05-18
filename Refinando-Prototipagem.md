@@ -14,14 +14,14 @@
 # Matriz Perfil X funcionalidade
 | Funcionalidade    | Vendedor | Comprador | Administrador|
 | ---               | -----    | ----      |  -----       | 
-| Criar Produto     |  X       |           |  X           | 
-| Ler produto       |  X       |           |  X           | 
-| Atualizar Produto |  X       |           |  X           | 
-| Deletar Produto   |  X       |           |  X           | 
-| Criar Compra      |          |  X        |  X           | 
-|Ler compra         |          |  X        |  X           | 
-|Atualizar Compra   |          |  X        |  X           | 
-|Deletar Compra     |          |  X        |  X           | 
+| Criar Produto     |    X     |           |  X           | 
+| Ler produto       |    X     |           |  X           | 
+| Atualizar Produto |    X     |           |  X           | 
+| Deletar Produto   |    X     |           |  X           | 
+| Criar Compra      |          |    X      |  X           | 
+|Ler compra         |          |    X      |  X           | 
+|Atualizar Compra   |          |    X      |  X           | 
+|Deletar Compra     |          |    X      |  X           | 
 
 # Priorização de Requisitos
 1. Mostrar catálogo
@@ -36,8 +36,8 @@
 10. Pesquisa
 
 # Responsáveis pelas entidades:
-* Compra - José
-* Produto - Victor
+* Compra - Victor
+* Produto - José
 
 ![image](https://user-images.githubusercontent.com/104699228/167915050-c0ea6a04-ca61-476b-a2bd-5b392dd30eeb.png)
 ![image](https://user-images.githubusercontent.com/104699228/167914578-5fa87b19-d729-4d77-945e-919f4527c8f3.png)
