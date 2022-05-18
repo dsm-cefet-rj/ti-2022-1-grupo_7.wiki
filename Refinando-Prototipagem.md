@@ -14,14 +14,14 @@
 # Matriz Perfil X funcionalidade
 | Funcionalidade    | Vendedor | Comprador | Administrador|
 | ---               | -----    | ----      |  -----       | 
-| Criar Produto     |          |  X        |  X           | 
-| Ler produto       |          |  X        |  X           | 
-| Atualizar Produto |          |  X        |  X           | 
-| Deletar Produto   |          |  X        |  X           | 
-| Criar Compra      |  X       |           |  X           | 
-|Ler compra         |  X       |           |  X           | 
-|Atualizar Compra   |  X       |           |  X           | 
-|Deletar Compra     |  X       |           |  X           | 
+| Criar Produto     |  X       |           |  X           | 
+| Ler produto       |  X       |           |  X           | 
+| Atualizar Produto |  X       |           |  X           | 
+| Deletar Produto   |  X       |           |  X           | 
+| Criar Compra      |          |  X        |  X           | 
+|Ler compra         |          |  X        |  X           | 
+|Atualizar Compra   |          |  X        |  X           | 
+|Deletar Compra     |          |  X        |  X           | 
 
 # Priorização de Requisitos
 1. Mostrar catálogo
