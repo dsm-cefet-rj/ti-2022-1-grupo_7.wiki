@@ -24,15 +24,15 @@
 |Deletar Compra     |  X       |           |  X           | 
 
 # Priorização de Requisitos
-1. Criar Produto
-2. Ler Produto
-3. Atualizar Produto
-4. Deletar Produto 
-5. Criar Compra
-6. Ler Compra 
+1. Mostrar catálogo
+2. Criar Compra
+3. Ler Compra
+4. Criar Produto
+5. Ler Produto
+6. Deletar Produto
 7. Atualizar Compra
 8. Deletar Compra
-9. Mostrar catálogo
+9. Atualizar Produto 
 10. Pesquisa
 
 # Responsáveis pelas entidades:
