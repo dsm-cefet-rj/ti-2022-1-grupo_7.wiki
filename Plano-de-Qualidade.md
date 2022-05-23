@@ -5,5 +5,8 @@ A outra ferramenta a ser usada e que fará a análise de possíveis fatores que 
 
 ![WhatsApp Image 2022-05-22 at 14 54 29](https://user-images.githubusercontent.com/78915531/169710623-7edb29cf-e0de-4e60-aa0e-4c0fbc226316.jpeg)
 
+# Controle de Qualidade
+Para a detecção de possíveis falhas do sistema, é viável a utilização de _**testes manuais**_, que serão as atividades relativas a qualidade do software. 
+
 
 
