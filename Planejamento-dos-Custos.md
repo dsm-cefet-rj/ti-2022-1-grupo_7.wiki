@@ -1,4 +1,5 @@
 # Planilha de Custos
 
-![EU8I14Mo_o](https://user-images.githubusercontent.com/102497892/169851194-92ca9fb2-af7d-4004-bf54-deb148ed41ec.png)
 
+![eZA0xaRU_o](https://user-images.githubusercontent.com/102497892/172072483-e027c598-ce71-4581-b642-34e0bdd1d578.png)
+U
