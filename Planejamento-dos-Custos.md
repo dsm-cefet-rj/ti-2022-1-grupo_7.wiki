@@ -1,4 +1,4 @@
 # Planilha de Custos
 
-![nplhV7Hj_t](https://user-images.githubusercontent.com/102497892/173207168-4fa2a061-eaf0-43c3-94e3-318feec0cf4f.jpg)
+![nplhV7Hj_o](https://user-images.githubusercontent.com/102497892/173207187-d7515b09-8b63-4c29-984f-48d7863954e6.png)
 
