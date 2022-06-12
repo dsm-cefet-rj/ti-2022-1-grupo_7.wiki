@@ -1,5 +1,7 @@
-# Riscos
-![fXj5vH5v_o](https://user-images.githubusercontent.com/102497892/170846537-69f51936-6366-490b-89b6-5e8b0f6a1db4.png)
+[Riscos](https://imgbox.com/cUaqHYFY)
+![cUaqHYFY_o](https://user-images.githubusercontent.com/102497892/173210307-59683eaa-8207-478e-bcc1-0e70c6b18a86.png)
+
+
 # [Comunicações](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/20122120779_cefet-rj_br/Eextrq2FMgtGsjakrNVIa-0BFXlsoVaMuYQz1o8mR5nWDg?e=y3VTfO)
 
 
