@@ -4,7 +4,7 @@
 ![HXTK6Dyd_o](https://user-images.githubusercontent.com/102497892/174499947-f5b3ab58-fc40-495f-9060-5c9ad1f4012e.png)
 # [Status Report-25/06/22](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/20122120779_cefet-rj_br/Ee8DRWfVyddNs_Ggq0Xkj4gBfQpBgaHENPf0vaKe-AARbw?e=KXgXwh)
 ![gK4gHSZe_o](https://user-images.githubusercontent.com/102497892/175796931-73af222d-aa1a-4990-b265-a3690d21c297.jpg)
-## Comunicação
+## Comunicação-22/06/22
 ![Lbz0AIMr_o](https://user-images.githubusercontent.com/102497892/175796955-c990f3e3-6f1f-4def-8756-edab7f494e85.png)
 
 
